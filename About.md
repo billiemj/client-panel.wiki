@@ -1,6 +1,8 @@
 # About this project
 This project is based on Udemy course client panel project found in [React Front to Back](https://www.udemy.com/course/react-front-to-back/)
 
+This project is for learning purposes 
+
 ## Additional Features
 
 * Styled with [MDBootstrap React Version](https://mdbootstrap.com/docs/react/)
