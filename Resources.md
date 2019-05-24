@@ -1,5 +1,5 @@
 # React 
-[React Front to Back](https://www.udemy.com/course/react-front-to-back/)
+[React Front to Back](https://www.udemy.com/course/react-front-to-back/) Udemy course
 
 [MDB React](https://mdbootstrap.com/docs/react/) Frontend frame work
 
